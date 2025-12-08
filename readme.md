@@ -6,7 +6,7 @@ This project applies several core data mining techniques to the **Online Retail 
 
 ---
 
-## ## **1. Classification Models**
+## **1. Classification Models**
 
 Two classification models were developed:
 
